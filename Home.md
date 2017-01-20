@@ -1,4 +1,4 @@
-# CompressedStacks.cpp: Bascis
+# CompressedStacks.cpp: Basics
 
 The CompressedStacks.cpp module/library implements the compressed stack structure. This data structure behaves like a usual stack with the usual push and pop operations but has the additional advantage that it uses less memory. Intuitively, when large blocks of information are pushed into the stack it *compresses* the bottom part (only stores partial information). This information is recomputed whenever it is needed afterward. See the paper of [Barba *et al.*](https://arxiv.org/abs/1208.3663) for more details on this structure.
 
