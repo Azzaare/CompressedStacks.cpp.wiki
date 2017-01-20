@@ -8,26 +8,26 @@ This compressed stack structure works correctly as a normal stack for any algori
 </p>
 
 ```cpp
-template <class T, class D> void StackAlgo<T, D>::run() {
+template <class T, class D, class I> void StackAlgo<T, D, I>::run() {
   initStack();
   while (notEndOfFile()) {
-  D data = readInput(line);
-  while (notEmptystack()) {
-  if (popCondition(data)) {
-  prePop(data);
-  elt = pop();
-  postPop(elt,data);
-  } else {
-  noPop(data);
-  }
-  }
-  if (pushCondition(data)) {
-  prePush(data);
-  push(data);
-  postPush(data);
-  } else {
-  noPush(data);
-  }
+    D data = readInput(line);
+    while (notEmptystack()) {
+      if (popCondition(data)) {
+        prePop(data);
+        elt = pop();
+        postPop(elt,data);
+      } else {
+        noPop(data);
+      }
+    }
+    if (pushCondition(data)) {
+      prePush(data);
+      push(data);
+      postPush(data);
+    } else {
+      noPush(data);
+    }
   }
   reportStack();
 }
@@ -35,13 +35,13 @@ template <class T, class D> void StackAlgo<T, D>::run() {
 ## Use case
 Concrete examples such as a basic test run and the convex hull problem can be found in the example section of this wiki.
 
-### Abstract example : ```Instance<T,D,I>```
+### Abstract example : ```Instance<T, D, I>```
 <p>An instance of a Stack Algorithm is described by a set of templates parameters T, D, and I and a set of methods used in the run function above.</p>
 
 ```cpp
 // T is the type of the context, D is the type of the input data and I is the type of your integer indexes.
 
-class Instance: public StackAlgo<T,D,I>{
+class Instance: public StackAlgo<T, D, I>{
 public:
   Instance(std::string filePath) : StackAlgo<T, D, I>(filePath) {}
 private:
