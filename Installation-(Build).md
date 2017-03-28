@@ -49,6 +49,19 @@ git clone https://github.com/Azzaare/CompressedStacks.cpp.git
 ```
 
 * Optional: creating aliases
+Each alias provided corresponds to a meaningful use for users and developpers. Their use makes easiers frequent call to cmake.
+
+Description of the different builds
+```cmake
+#+---------------+--------------+--------------+----------|
+#|               | optimization | assert works | stripped |
+#+---------------+--------------+--------------+----------|
+#|     Debug     |     no       |     yes      |    no    |
+#|    Release    |    full      |      no      |   yes    |
+#| RelWithDebInfo|    good      |      no      |    no    |
+#|   MinSizeRel  |    size      |      no      |   yes    |
+#+---------------+--------------+--------------+----------|
+```
 ```
 alias cmakedebug='cmake $1 -DCMAKE_BUILD_TYPE=DEBUG'
 alias cmakerelease='cmake $1 -DCMAKE_BUILD_TYPE=RELEASE'
@@ -56,18 +69,30 @@ alias cmakerelwithdebinfo='cmake $1 -DCMAKE_BUILD_TYPE=RELWITHDEBINFO'
 alias cmakeminsizerel='cmake $1 -DCMAKE_BUILD_TYPE=MINSIZEREL'
 ```
 
-* Make a build directory and build
+* Make a build directory
 ```
 mkdir build_directory
 cd build_directory
+```
+
+* Generate makefile with CMake
+```
 cmakerelease ..
+```
+or
+```
+cmake .. -DCMAKE_BUILD_TYPE=RELEASE
+```
+* Build the executable
+```
+make
 ```
 
 ## Mac OS
 The behavior should be similar to the one above in the Linux section. If differences are noted or issued, this section will be updated accordingly.
 
 ## Windows (Visual Studio)
-To build with Visual Studio (use cmake or cmake.exe or path_to_cmake/cmake.exe depending on your configuration), please follow the examples below. More instructions for other variants of Visual Studio are available in `/CMakeLists.txt`.
+To generate a Visual Studio project (use cmake or cmake.exe or path_to_cmake/cmake.exe depending on your configuration), please follow the example below. More instructions for other variants of Visual Studio are available in `/CMakeLists.txt`.
 ```
 mkdir build_directory
 cd build_directory
@@ -81,3 +106,5 @@ or
 ```
 cmake.exe .. -G "Visual Studio 14 2015"
 ```
+
+Solutions (.sln file) will be built for each configuration.
