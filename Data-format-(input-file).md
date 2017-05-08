@@ -19,5 +19,6 @@ b 2
 
 * `n 64` indicates that the expected number of elements in the data input is 64
 * `p 3` indicates that the stack used will be a compressed one with a space order of 3 elements
-* `b 2` indicates that the top elements of the stack can be accessed directly 
+* `b 2` indicates that the top elements of the stack can be accessed directly
+
 `p` and `b` are optional. By default `b` is set to 0. If `p` is not present the stack used will be a classical one (no compression).
