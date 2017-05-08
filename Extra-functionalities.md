@@ -1,4 +1,4 @@
-Extra functionalities for any Stack Algorithm run will add some overhead to the minimal code. As the aim of most of the users of this library is to optimize space efficiency while marginally reducing the execution time, we chose to provide some of those extra functionalities as options. Any such space-consuming option, current and future, can be found in the `extras/` folder.
+Extra functionalities for any Stack Algorithm run will add some overhead to the minimal code. As the aim of most of the users of this library is to optimize space efficiency while marginally increasing the execution time, we chose to provide some of those extra functionalities as options. Any such space-consuming option, current and future ones, can be found in the `extras/` folder.
 
 ## Custom bit size for indexation
 To further optimize the space usage of the compressed stack, the bit size of the unsigned integers used for the indexation of the data is left to the user. By default, we provide 8, 16, 32, and 64 bits unsigned integers.
