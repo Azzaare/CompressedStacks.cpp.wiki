@@ -24,5 +24,3 @@ convexHull.run();
 // Print the actual state of the stack at the end of the algorithm
 convexHull.println();
 ```
-## Experimental results
-Here come the results additional to the one we provide in the article and that do not fit such as tables or additional plots. Yago, it is for you again.
