@@ -2,6 +2,8 @@ Those two tables store the numerical results of two sets of experiments evaluati
 
 On the contrary, the second scenario, ''Christmas Tree'', is unfavorable to the compression and illustrates the worst gain of memory and loss of speed a user can expect.
 
+Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tablePushOnly.csv tablePushOnly.csv] and [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tableChristmasTree.csv tableChristmasTree.csv].
+
 ==Push Only scenario==
 
 {| class="wikitable"
