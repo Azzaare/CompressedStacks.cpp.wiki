@@ -26,4 +26,4 @@ testRun.run();
 testRun.println();
 ```
 ## Experimental results
-Here come the results additional to the one we provide in the article and that do not fit such as tables or additional plots. Yago, it is for you again.
+Tables containing results for a best case and worst case scenarii are available on [Numerical-results-(tables)](https://github.com/Azzaare/CompressedStacks.cpp/wiki/Numerical-results-(tables)).
