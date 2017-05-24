@@ -1,4 +1,4 @@
-Those two tables store the numerical results of two sets of experiments evaluating the compressed stack structure. The first scenario, ''Push Only'', is favorable to the compression as it pushes all the data into the stack. It illustrates the potential of compression of the Compressed Stacks.
+Those two tables store the numerical results of two sets of experiments evaluating the compressed stack structure. Both uses the TestRun example. The first scenario, ''Push Only'', is favorable to the compression as it pushes all the data into the stack. It illustrates the potential of compression of the Compressed Stacks.
 
 On the contrary, the second scenario, ''Christmas Tree'', is unfavorable to the compression and illustrates the worst gain of memory and loss of speed a user can expect.
 
