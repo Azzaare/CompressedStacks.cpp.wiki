@@ -9,10 +9,19 @@ We use the context as an auxiliary variable to count the number of pops to execu
 An instance generator is provided as `examples/testrun/generateInputTestRun.cpp`. If the provided CMake file `CMakeLists.txt` is used as described in the [Installation (Build)](https://github.com/Azzaare/CompressedStacks.cpp/wiki/Installation-(Build)) page, an executable to generate TestRun instances will be built.
 
 The `generateInputTestRun` executable can be called as follows.
+```bash
+path_to_executable/generateInputTestRun path_to_file/file_name instancetype stacktype size space rand_min rand_max pop_probability
 ```
-generateInputTestRun here comes Yago's example
+
+Specific examples can be generated as follows. The first is general example with a given probability of pop. The second is a "hard" scenario for the compressed stack that is called Chrismas Tree.
+```bash
+// Push and pop with probablity 10% (n=1000, p=50)
+// Random integers are generated between 11 and 732
+path_to_executable/generateInputTestRun path_to_file/file_name 1 1 1000 50 11 732 0.1
+
+// Christmas tree with step and cycle 8 and push 4, (n=1000, p=50)
+path_to_executable/generateInputTestRun path_to_file/file_name 3 1 1000 50 8 8 4
 ```
-Where ... are this that and such.
 
 ## Basic usage
 If we suppose the path to the previous generated instance is stored in the variable `filePath`, then a simple utilization of the library would be as such:
@@ -25,5 +34,13 @@ testRun.run();
 // Print the actual state of the stack at the end of the algorithm
 testRun.println();
 ```
+### Example with command line
+Two instances are available in this repository for the TestRun problem. They can be executed as easily as
+```bash
+// We assume the user is at the root directory of the library
+build_directory/testrun8 examples/testrun/instances/testFilePushProbablility10p50n1000.txt
+build_directory/testrun8 examples/testrun/instances/testFileChristmasTreeCycle8Step8Pop4n1000p50.txt
+```
+
 ## Experimental results
 Tables containing results for a best case and worst case scenarii are available on [Numerical-results-(tables)](https://github.com/Azzaare/CompressedStacks.cpp/wiki/Numerical-results-(tables)).
