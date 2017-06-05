@@ -23,4 +23,4 @@ b 2
 
 `p` and `b` are optional. By default `b` is set to 0. If `p` is not present the stack used will be a classical one (no compression).
 
-Two instances for TestRun and one for ConvexHull can be found in their respective examples folder. 
+Two instances for TestRun and one for UpperHull can be found in their respective examples folder. 
