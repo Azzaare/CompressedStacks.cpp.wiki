@@ -10,7 +10,7 @@ Another reason might be related to debugging purposes. Some bugs could be existi
 
 Finally, we also provide another Stack Algorithm in `extras/stackAlgoExtras.hpp` that possesses both a compressed stack and a classic stack. This class will run and compare the state of both stacks all along the execution of the algorithm. Specific errors are raised to signal any difference in behavior.
 
-As explained in the examples (`examples/testrun/testrunExtras.cpp` and `examples/testrun/convexHullExtras.cpp`), the different calls available are explained below.
+As explained in the examples (`examples/testrun/testrunExtras.cpp` and `examples/testrun/upperHullExtras.cpp`), the different calls available are explained below.
 ```cpp
 /*==============================================================================
   How to use
