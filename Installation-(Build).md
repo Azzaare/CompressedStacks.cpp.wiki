@@ -3,22 +3,22 @@ A makefile, using CMake 3.1.0+, is available in the repository as `/CMakeLists.t
 The easiest way to use this library is to install [CMake](https://cmake.org/) and [Git](https://git-scm.com/). The explanations below suppose that both tools are installed.
 
 ## Standalone 
-This library can be used as a standalone program. Two examples, ConvexHull and TestRun, of problems are given in the `/examples` folder. The provided makefile builds a set of executables for both problems. If some executables are not required or wanted, it is sufficient to comment the related `add_executable` lines.
+This library can be used as a standalone program. Two examples, UpperHull and TestRun, of problems are given in the `/examples` folder. The provided makefile builds a set of executables for both problems. If some executables are not required or wanted, it is sufficient to comment the related `add_executable` lines.
 
 ```cmake
-# Convex Hulls : 8, 16, 32 or 64 bits and the version with extras
-file(GLOB SOURCES "examples/convexhull/convexHull8.cpp")
-add_executable(convexhull8 ${SOURCES})
-file(GLOB SOURCES "examples/convexhull/convexHull16.cpp")
-add_executable(convexhull16 ${SOURCES})
-file(GLOB SOURCES "examples/convexhull/convexHull32.cpp")
-add_executable(convexhull32 ${SOURCES})
-file(GLOB SOURCES "examples/convexhull/convexHull64.cpp")
-add_executable(convexhull64 ${SOURCES})
-file(GLOB SOURCES "examples/convexhull/convexHullExtras.cpp")
-add_executable(convexhullextras ${SOURCES})
-file(GLOB SOURCES "examples/convexhull/generateInputConvexHull.cpp")
-add_executable(generateInputConvexHull ${SOURCES})
+# Upper Hulls : 8, 16, 32 or 64 bits and the version with extras
+file(GLOB SOURCES "examples/upperhull/upperHull8.cpp")
+add_executable(upperhull8 ${SOURCES})
+file(GLOB SOURCES "examples/upperhull/upperHull16.cpp")
+add_executable(upperhull16 ${SOURCES})
+file(GLOB SOURCES "examples/upperhull/upperHull32.cpp")
+add_executable(upperhull32 ${SOURCES})
+file(GLOB SOURCES "examples/upperhull/upperHull64.cpp")
+add_executable(upperhull64 ${SOURCES})
+file(GLOB SOURCES "examples/upperhull/upperHullExtras.cpp")
+add_executable(upperhullextras ${SOURCES})
+file(GLOB SOURCES "examples/upperhull/generateInputUpperHull.cpp")
+add_executable(generateInputUpperHull ${SOURCES})
 
 # Test Run : 8, 16, 32 or 64 bits and the version with extras
 file(GLOB SOURCES "examples/testrun/testrun8.cpp")
@@ -37,7 +37,7 @@ add_executable(generateInputTestRun ${SOURCES})
 
 ## External header-only library
 The whole CompressedStack.cpp library is conceived as a header-only library (neither static nor dynamic). The source code needs to be incorporated into the project building path and build along the rest of the user code.
-The two problems, ConvexHull and TestRun, are provided as examples on how to do it.
+The two problems, UpperHull and TestRun, are provided as examples on how to do it.
 
 Please note that the content of the `/extras` folder should not be linked unless some specific functionality is required, as it adds some memory overhead.
 
