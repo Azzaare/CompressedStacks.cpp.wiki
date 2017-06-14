@@ -13,13 +13,13 @@ The `generateInputTestRun` executable can be called as follows.
 path_to_executable/generateInputTestRun path_to_file/file_name instancetype stacktype size space rand_min rand_max pop_probability
 ```
 
-Specific examples can be generated as follows. The first is general example with a given probability of pop. The second is a "hard" scenario for the compressed stack that is called Chrismas Tree.
+Specific examples can be generated as follows. The first is general example with a given probability of pop. The second is a "hard" scenario for the compressed stack that is called Chrismas Tree. More explanation can be found in "TODO: link to the arxiv article"
 ```bash
-// Push and pop with probablity 10% (n=1000, p=50)
+// Push everything and pop with probablity 10% (n=1000, p=50)
 // Random integers are generated between 11 and 732
 path_to_executable/generateInputTestRun path_to_file/file_name 1 1 1000 50 11 732 0.1
 
-// Christmas tree with step and cycle 8 and push 4, (n=1000, p=50)
+// Christmas tree with step and cycle 8 and pop 4, (n=1000, p=50)
 path_to_executable/generateInputTestRun path_to_file/file_name 3 1 1000 50 8 8 4
 ```
 
