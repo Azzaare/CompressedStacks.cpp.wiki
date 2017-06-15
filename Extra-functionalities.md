@@ -4,9 +4,7 @@ Extra functionalities for any Stack Algorithm run will add some overhead to the 
 To further optimize the space usage of the compressed stack, the bit size of the unsigned integers used for the indexation of the data is left to the user. By default, we provide 8, 16, 32, and 64 bits unsigned integers.
 
 ## Classic Stack (as an optional functionality)
-Some users might want to use a classic stack structure within our Stack Algorithm framework. The most obvious reason would be to fully beneficiate of the speed of the Classic Stack while ignoring the space consumption.
-
-Another reason might be related to debugging purposes. Some bugs could be existing only through the Compressed Stack structure, and running the user's algorithm on the Classic Stack can confirm the origin of such bugs.
+Stack algorithms can also be solved with a classic uncompressed stac. We provide access to a classic stack in case the user so desires (say, for debugging purposes).
 
 Finally, we also provide another Stack Algorithm in `extras/stackAlgoExtras.hpp` that possesses both a compressed stack and a classic stack. This class will run and compare the state of both stacks all along the execution of the algorithm. Specific errors are raised to signal any difference in behavior.
 
