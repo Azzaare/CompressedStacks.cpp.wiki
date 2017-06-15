@@ -8,7 +8,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 
 {| class="wikitable"
 ! rowspan="2" style="text-align: center; font-weight: bold;" | Size
-! rowspan="2" style="text-align: center; font-weight: bold;" | 2^i
 ! colspan="2" style="text-align: center; font-weight: bold;" | Classique
 ! colspan="2" style="text-align: center; font-weight: bold;" | 10
 ! colspan="2" style="text-align: center; font-weight: bold;" | 50
@@ -39,7 +38,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center; font-style: italic;" | mem
 |-
 | style="text-align: center;" | 1024
-| style="text-align: center;" | 10
 | style="text-align: center;" | 0
 | style="text-align: center;" | 31310
 | style="text-align: center;" | 0
@@ -60,7 +58,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 11065
 |-
 | style="text-align: center;" | 2048
-| style="text-align: center;" | 11
 | style="text-align: center;" | 0
 | style="text-align: center;" | 55885
 | style="text-align: center;" | 0
@@ -81,7 +78,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 11456
 |-
 | style="text-align: center;" | 4096
-| style="text-align: center;" | 12
 | style="text-align: center;" | 0
 | style="text-align: center;" | 105038
 | style="text-align: center;" | 0
@@ -102,7 +98,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 15036
 |-
 | style="text-align: center;" | 8192
-| style="text-align: center;" | 13
 | style="text-align: center;" | 0
 | style="text-align: center;" | 203343
 | style="text-align: center;" | 0
@@ -123,7 +118,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 15109
 |-
 | style="text-align: center;" | 16384
-| style="text-align: center;" | 14
 | style="text-align: center;" | 0
 | style="text-align: center;" | 399951
 | style="text-align: center;" | 0
@@ -144,7 +138,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 15707
 |-
 | style="text-align: center;" | 32768
-| style="text-align: center;" | 15
 | style="text-align: center;" | 0
 | style="text-align: center;" | 793167
 | style="text-align: center;" | 1
@@ -165,7 +158,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 16131
 |-
 | style="text-align: center;" | 65536
-| style="text-align: center;" | 16
 | style="text-align: center;" | 1
 | style="text-align: center;" | 1579600
 | style="text-align: center;" | 0
@@ -186,7 +178,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 16225
 |-
 | style="text-align: center;" | 131072
-| style="text-align: center;" | 17
 | style="text-align: center;" | 0
 | style="text-align: center;" | 3152464
 | style="text-align: center;" | 1
@@ -207,7 +198,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 18980
 |-
 | style="text-align: center;" | 262144
-| style="text-align: center;" | 18
 | style="text-align: center;" | 0
 | style="text-align: center;" | 6298192
 | style="text-align: center;" | 1
@@ -228,7 +218,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 19761
 |-
 | style="text-align: center;" | 524288
-| style="text-align: center;" | 19
 | style="text-align: center;" | 1
 | style="text-align: center;" | 12589649
 | style="text-align: center;" | 1
@@ -249,7 +238,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 19837
 |-
 | style="text-align: center;" | 1048576
-| style="text-align: center;" | 20
 | style="text-align: center;" | 2
 | style="text-align: center;" | 25172561
 | style="text-align: center;" | 4
@@ -270,7 +258,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 20618
 |-
 | style="text-align: center;" | 2097152
-| style="text-align: center;" | 21
 | style="text-align: center;" | 3
 | style="text-align: center;" | 50338385
 | style="text-align: center;" | 7
@@ -291,7 +278,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 20949
 |-
 | style="text-align: center;" | 4194304
-| style="text-align: center;" | 22
 | style="text-align: center;" | 7
 | style="text-align: center;" | 100670033
 | style="text-align: center;" | 15
@@ -312,7 +298,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 21090
 |-
 | style="text-align: center;" | 8388608
-| style="text-align: center;" | 23
 | style="text-align: center;" | 13
 | style="text-align: center;" | 201333330
 | style="text-align: center;" | 28
@@ -333,7 +318,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 21857
 |-
 | style="text-align: center;" | 16777216
-| style="text-align: center;" | 24
 | style="text-align: center;" | 22
 | style="text-align: center;" | 402659921
 | style="text-align: center;" | 52
@@ -354,7 +338,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 31294
 |-
 | style="text-align: center;" | 33554432
-| style="text-align: center;" | 25
 | style="text-align: center;" | 49
 | style="text-align: center;" | 805313106
 | style="text-align: center;" | 103
@@ -375,7 +358,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 32102
 |-
 | style="text-align: center;" | 67108864
-| style="text-align: center;" | 26
 | style="text-align: center;" | 95
 | style="text-align: center;" | 1610619475
 | style="text-align: center;" | 242
@@ -396,7 +378,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 32103
 |-
 | style="text-align: center;" | 134217728
-| style="text-align: center;" | 27
 | style="text-align: center;" | 203
 | style="text-align: center;" | 3221232211
 | style="text-align: center;" | 502
@@ -417,7 +398,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 33052
 |-
 | style="text-align: center;" | 268435456
-| style="text-align: center;" | 28
 | style="text-align: center;" | 453
 | style="text-align: center;" | 6442457683
 | style="text-align: center;" | 885
@@ -438,7 +418,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 33478
 |-
 | style="text-align: center;" | 536870912
-| style="text-align: center;" | 29
 | style="text-align: center;" | 816
 | style="text-align: center;" | 12884908628
 | style="text-align: center;" | 2074
@@ -459,7 +438,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 34176
 |-
 | style="text-align: center;" | 1073741824
-| style="text-align: center;" | 30
 | style="text-align: center;" | 1250
 | style="text-align: center;" | 25769942944
 | style="text-align: center;" | 5590
@@ -484,7 +462,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 
 {| class="wikitable"
 ! rowspan="2" style="text-align: center; font-weight: bold;" | Size
-! rowspan="2" style="text-align: center; font-weight: bold;" | 2^i
 ! colspan="2" style="text-align: center; font-weight: bold;" | Classique
 ! colspan="2" style="text-align: center; font-weight: bold;" | 10
 ! colspan="2" style="text-align: center; font-weight: bold;" | 50
@@ -515,7 +492,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center; font-style: italic;" | mem
 |-
 | style="text-align: center;" | 1024
-| style="text-align: center;" | 10
 | style="text-align: center;" | 0
 | style="text-align: center;" | 9788
 | style="text-align: center;" | 0
@@ -536,7 +512,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 12075
 |-
 | style="text-align: center;" | 2048
-| style="text-align: center;" | 11
 | style="text-align: center;" | 0
 | style="text-align: center;" | 12860
 | style="text-align: center;" | 0
@@ -557,7 +532,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 13179
 |-
 | style="text-align: center;" | 4096
-| style="text-align: center;" | 12
 | style="text-align: center;" | 0
 | style="text-align: center;" | 19004
 | style="text-align: center;" | 0
@@ -578,7 +552,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 16579
 |-
 | style="text-align: center;" | 8192
-| style="text-align: center;" | 13
 | style="text-align: center;" | 0
 | style="text-align: center;" | 19004
 | style="text-align: center;" | 0
@@ -599,7 +572,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 18031
 |-
 | style="text-align: center;" | 16384
-| style="text-align: center;" | 14
 | style="text-align: center;" | 0
 | style="text-align: center;" | 31293
 | style="text-align: center;" | 0
@@ -620,7 +592,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 18552
 |-
 | style="text-align: center;" | 32768
-| style="text-align: center;" | 15
 | style="text-align: center;" | 0
 | style="text-align: center;" | 55869
 | style="text-align: center;" | 0
@@ -641,7 +612,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 23173
 |-
 | style="text-align: center;" | 65536
-| style="text-align: center;" | 16
 | style="text-align: center;" | 0
 | style="text-align: center;" | 55869
 | style="text-align: center;" | 1
@@ -662,7 +632,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 26261
 |-
 | style="text-align: center;" | 131072
-| style="text-align: center;" | 17
 | style="text-align: center;" | 1
 | style="text-align: center;" | 105022
 | style="text-align: center;" | 1
@@ -683,7 +652,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 26262
 |-
 | style="text-align: center;" | 262144
-| style="text-align: center;" | 18
 | style="text-align: center;" | 0
 | style="text-align: center;" | 203326
 | style="text-align: center;" | 2
@@ -704,7 +672,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 24834
 |-
 | style="text-align: center;" | 524288
-| style="text-align: center;" | 19
 | style="text-align: center;" | 0
 | style="text-align: center;" | 203326
 | style="text-align: center;" | 3
@@ -725,7 +692,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 31962
 |-
 | style="text-align: center;" | 1048576
-| style="text-align: center;" | 20
 | style="text-align: center;" | 0
 | style="text-align: center;" | 399935
 | style="text-align: center;" | 5
@@ -746,7 +712,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 31963
 |-
 | style="text-align: center;" | 2097152
-| style="text-align: center;" | 21
 | style="text-align: center;" | 2
 | style="text-align: center;" | 793151
 | style="text-align: center;" | 13
@@ -767,7 +732,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 34851
 |-
 | style="text-align: center;" | 4194304
-| style="text-align: center;" | 22
 | style="text-align: center;" | 3
 | style="text-align: center;" | 793151
 | style="text-align: center;" | 29
@@ -788,7 +752,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 41683
 |-
 | style="text-align: center;" | 8388608
-| style="text-align: center;" | 23
 | style="text-align: center;" | 7
 | style="text-align: center;" | 1579583
 | style="text-align: center;" | 67
@@ -809,7 +772,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 41683
 |-
 | style="text-align: center;" | 16777216
-| style="text-align: center;" | 24
 | style="text-align: center;" | 14
 | style="text-align: center;" | 3152448
 | style="text-align: center;" | 145
@@ -830,7 +792,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 42788
 |-
 | style="text-align: center;" | 33554432
-| style="text-align: center;" | 25
 | style="text-align: center;" | 27
 | style="text-align: center;" | 3152448
 | style="text-align: center;" | 290
@@ -851,7 +812,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 46200
 |-
 | style="text-align: center;" | 67108864
-| style="text-align: center;" | 26
 | style="text-align: center;" | 53
 | style="text-align: center;" | 6298176
 | style="text-align: center;" | 591
@@ -872,7 +832,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 46096
 |-
 | style="text-align: center;" | 134217728
-| style="text-align: center;" | 27
 | style="text-align: center;" | 105
 | style="text-align: center;" | 12589633
 | style="text-align: center;" | 1510
@@ -893,7 +852,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 55621
 |-
 | style="text-align: center;" | 268435456
-| style="text-align: center;" | 28
 | style="text-align: center;" | 212
 | style="text-align: center;" | 12589633
 | style="text-align: center;" | 2990
@@ -914,7 +872,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 62141
 |-
 | style="text-align: center;" | 536870912
-| style="text-align: center;" | 29
 | style="text-align: center;" | 479
 | style="text-align: center;" | 25172545
 | style="text-align: center;" | 6123
@@ -935,7 +892,6 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 | style="text-align: center;" | 63149
 |-
 | style="text-align: center;" | 1073741824
-| style="text-align: center;" | 30
 | style="text-align: center;" | 1195
 | style="text-align: center;" | 50338370
 | style="text-align: center;" | 16051
