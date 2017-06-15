@@ -48,8 +48,7 @@ Please note that the content of the `/extras` folder should not be linked unless
 git clone https://github.com/Azzaare/CompressedStacks.cpp.git
 ```
 
-* Optional: creating aliases
-Each alias provided corresponds to a meaningful use for users and developers. Their use makes easier frequent calls to cmake.
+* Optional: creating aliases. Each alias provided corresponds to a meaningful use for users and developers. Their use makes easier frequent calls to cmake.
 
 Description of the different builds
 ```cmake
@@ -62,7 +61,8 @@ Description of the different builds
 #|   MinSizeRel  |    size      |      no      |   yes    |
 #+---------------+--------------+--------------+----------|
 ```
-```
+
+```bash
 alias cmakedebug='cmake $1 -DCMAKE_BUILD_TYPE=DEBUG'
 alias cmakerelease='cmake $1 -DCMAKE_BUILD_TYPE=RELEASE'
 alias cmakerelwithdebinfo='cmake $1 -DCMAKE_BUILD_TYPE=RELWITHDEBINFO'
@@ -70,6 +70,7 @@ alias cmakeminsizerel='cmake $1 -DCMAKE_BUILD_TYPE=MINSIZEREL'
 ```
 
 * Make a build directory
+
 ```
 mkdir build_directory
 cd build_directory
@@ -104,4 +105,4 @@ or
 cmake.exe .. -G "Visual Studio 14 2015"
 ```
 
-Solutions (.sln file) will be built for each configuration.
+Solutions (.sln file) will be built for each configuration. 
