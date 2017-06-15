@@ -8,7 +8,7 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 
 {| class="wikitable"
 ! rowspan="2" style="text-align: center; font-weight: bold;" | Size
-! colspan="2" style="text-align: center; font-weight: bold;" | Classique
+! colspan="2" style="text-align: center; font-weight: bold;" | Classic
 ! colspan="2" style="text-align: center; font-weight: bold;" | 10
 ! colspan="2" style="text-align: center; font-weight: bold;" | 50
 ! colspan="2" style="text-align: center; font-weight: bold;" | 100
@@ -462,7 +462,7 @@ Files are available as [https://github.com/Azzaare/CompressedStacks.cpp/wiki/tab
 
 {| class="wikitable"
 ! rowspan="2" style="text-align: center; font-weight: bold;" | Size
-! colspan="2" style="text-align: center; font-weight: bold;" | Classique
+! colspan="2" style="text-align: center; font-weight: bold;" | Classic
 ! colspan="2" style="text-align: center; font-weight: bold;" | 10
 ! colspan="2" style="text-align: center; font-weight: bold;" | 50
 ! colspan="2" style="text-align: center; font-weight: bold;" | 100
