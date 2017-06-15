@@ -42,7 +42,7 @@ The two problems, UpperHull and TestRun, are provided as examples on how to do i
 Please note that the content of the `/extras` folder should not be linked unless some specific functionality is required, as it adds some memory overhead.
 
 # Platform guide
-## Linux 
+## Linux & Mac OS (and probably any UNIX)
 * Clone the git repository
 ```sh
 git clone https://github.com/Azzaare/CompressedStacks.cpp.git
@@ -87,9 +87,6 @@ cmake .. -DCMAKE_BUILD_TYPE=RELEASE
 ```
 make
 ```
-
-## Mac OS
-The behavior should be similar to the one above in the Linux section. If differences are noted or issued, this section will be updated accordingly.
 
 ## Windows (Visual Studio)
 To generate a Visual Studio project (use cmake or cmake.exe or path_to_cmake/cmake.exe depending on your configuration), please follow the example below. More instructions for other variants of Visual Studio are available in `/CMakeLists.txt`.
