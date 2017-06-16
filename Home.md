@@ -3,10 +3,7 @@
 The CompressedStacks.cpp module/library implements the compressed stack structure. This data structure behaves like a usual stack with the usual push and pop operations but has the additional advantage that it uses less memory. Intuitively, when large blocks of information are pushed into the stack it *compresses* the bottom part (only stores partial information). This information is recomputed whenever it is needed afterward. See the paper of [Barba *et al.*](https://arxiv.org/abs/1208.3663) for more details on this structure.
 
 ## Description of Stack Algorithms
-<p>
-This structure works mostly as a normal stack (handling push and pop operations, as well as being able to access the top k elements of the stack, for some small k). Note that this structure can only be used with sequential deterministic algorithms. We model these algorithms with the template StackAlgo whose only implemented function implemented is the run operation in which we scan the whole input (see code below). More information about the implementation can be found in [Baffier *et al.*](https://arxiv.org/abs/1706.04708).
-</p>
-
+This structure works mostly as a normal stack (handling push and pop operations, as well as being able to access the top k elements of the stack, for some small k). Note that this structure can only be used with sequential deterministic algorithms. We model these algorithms with the template StackAlgo whose only implemented function implemented is the run operation in which we scan the whole input (see code below). More information about the implementation can be found in [Baffier *et al*](https://arxiv.org/abs/1706.04708).
 ```cpp
 template <class T, class D, class I> void StackAlgo<T, D, I>::run() {
   initStack();
@@ -36,7 +33,7 @@ template <class T, class D, class I> void StackAlgo<T, D, I>::run() {
 Concrete examples such as a basic test run and the upper hull problem can be found in the example section of this wiki.
 
 ### Abstract example : ```Instance<T, D, I>```
-<p>An instance of a Stack Algorithm is described by a set of templates parameters T, D, and I and a set of methods used in the run function above.</p>
+An instance of a Stack Algorithm is described by a set of templates parameters T, D, and I and a set of methods used in the run function above.
 
 ```cpp
 // T is the type of the context, D is the type of the input data and I is the type of your integer indexes.
