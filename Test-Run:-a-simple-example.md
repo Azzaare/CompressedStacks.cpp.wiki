@@ -43,4 +43,4 @@ build_directory/testrun8 examples/testrun/instances/testFileChristmasTreeCycle8S
 ```
 
 ## Experimental results
-Tables containing results for a best case and worst case scenarii are available on [Numerical-results-(tables)](https://github.com/Azzaare/CompressedStacks.cpp/wiki/Numerical-results-(tables)).
+Tables containing results for a best case and worst case scenarii are available on [Numerical-results-(tables)](https://github.com/Azzaare/CompressedStacks.cpp/wiki/Numerical-results-(tables)). In [Baffier *et al*](https://arxiv.org/abs/1706.04708), those results are interpreted.
