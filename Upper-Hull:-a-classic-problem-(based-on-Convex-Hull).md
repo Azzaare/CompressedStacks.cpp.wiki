@@ -1,5 +1,5 @@
 ## Problem description
-The convex hull is the smallest convex set that encloses all of the points of a given a list of points. Please check [Wikipedia](https://en.wikipedia.org/wiki/Convex_hull) or other resources for more details. The upper hull problem is then only the upper half of the convex hull.
+The convex hull is the smallest convex set that encloses all of the points of a given a list of points. Please check [Wikipedia](https://en.wikipedia.org/wiki/Convex_hull) or other resources for more details. The upper hull problem is then only the upper half of the convex hull. More details on this problem and its implmentation in  [Baffier *et al*](https://arxiv.org/abs/1706.04708).
 
 Here, we assume that the points are in the plan (2D space) and sorted in increasing values of their x-coordinate.
 
