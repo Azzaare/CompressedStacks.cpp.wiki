@@ -4,7 +4,7 @@ The CompressedStacks.cpp module/library implements the compressed stack structur
 
 ## Description of Stack Algorithms
 <p>
-This structure works mostly as a normal stack (handling push and pop operations, as well as being able to access the top k elements of the stack, for some small k). Note that this structure can only be used with sequential deterministic algorithms. We model these algorithms with the template StackAlgo whose only implemented function implemented is the run operation in which we scan the whole input (see code below).
+This structure works mostly as a normal stack (handling push and pop operations, as well as being able to access the top k elements of the stack, for some small k). Note that this structure can only be used with sequential deterministic algorithms. We model these algorithms with the template StackAlgo whose only implemented function implemented is the run operation in which we scan the whole input (see code below). More information about the implementation can be found in [Baffier *et al.*](https://arxiv.org/abs/1706.04708).
 </p>
 
 ```cpp
